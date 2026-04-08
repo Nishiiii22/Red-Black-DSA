@@ -1,0 +1,22 @@
+# Build outputs
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+
+# IDE/editor files
+.vscode/
+.idea/
+*.suo
+*.user
+*.ncb
+*.cache
+*.pdb
+
+# OS-specific
+.DS_Store
+Thumbs.db

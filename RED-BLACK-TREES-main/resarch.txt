@@ -1,0 +1,4 @@
+In bst the presence of skew tree may lead to time complexity of T.C= O(N)
+due to that we move more AVL self balanced trees 
+but for the larger value of N it also require more time 
+so more for fusion trees
